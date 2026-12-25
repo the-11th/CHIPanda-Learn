@@ -2,33 +2,63 @@
 
 # CHIPanda Learn · 熊猫中文
 
-**Turn the Mandarin you already understand into Chinese you can read and write.**
+A Mandarin reader for bilingual speakers who understand more than they can read.
 
 [**Download for Mac**](https://github.com/the-11th/CHIPanda-Learn/releases/latest/download/CHIPanda-Learn-Mac.zip) · [**Download for Samsung & Android**](https://github.com/the-11th/CHIPanda-Learn/releases/latest/download/CHIPanda-Learn-Android.apk) · [Release notes](https://github.com/the-11th/CHIPanda-Learn/releases/latest)
 
-[Mac installation](#install-on-mac) · [Samsung installation](#install-on-samsung-or-android) · [Your first reading](#your-first-reading)
-
-<img src="images/mac-guided.png" width="760" alt="A panda beside the sentence-by-sentence reader for 末班车, The Last Bus, at a rainy bus stop">
+[Mac installation](#install-on-mac) · [Samsung installation](#install-on-samsung-or-android) · [How ratings work](#four-steps-from-new-to-mastered)
 
 </div>
 
-## Already know how it sounds?
+You hear *mò bān chē* and know it means the last bus. Finding **末班车** on a timetable can take a few seconds longer.
 
-You hear *yǔ yuè xià yuè dà* and picture the rain coming down harder. Then you see **雨越下越大** and slow down. CHIPanda Learn lets you listen to that line, check **越下越大** as a phrase and come back to it later with fewer hints.
+CHIPanda Learn has 800 short readings in simplified Chinese, with Mandarin audio and English sentence translations. You can start with a story you understand by ear, mark the words you needed help reading and practice them in a game. When you open the story again, your ratings determine which words still have pinyin.
 
-The app appears on your device as **ChiPanda** or **熊猫中文**. It’s designed for bilingual and heritage Mandarin speakers who want to build reading fluency, learn vocabulary in context and practice writing simplified Chinese. The menus are in Chinese, with pinyin support. English definitions and sentence translations are available as you read.
+## One reader, two stories
 
-| Find something to read | Follow the sentence | Recognize the characters |
-| :---: | :---: | :---: |
-| <img src="images/library.png" width="215" alt="Android bookshelf with illustrated covers and HSK levels"> | <img src="images/reader.png" width="215" alt="Android reader with sentence playback and translation buttons"> | <img src="images/lanterns.png" width="215" alt="In the lantern game, match xǐ huan to 喜欢"> |
+| Easier · 末班车 · The Last Bus | Harder · 城市边缘的黑夜 · Night at the Edge of the City |
+| :--- | :--- |
+| <img src="images/last-bus.png" width="420" alt="Level 2 story. Only 末班车 has pinyin in the opening four sentences."> | <img src="images/night-sky.png" width="420" alt="Level 8 story. Several words have pinyin, including 天文社, 观测 and 肉眼可见."> |
+| **Level 2.** In four sentences, this reader needs a hint for just one word, **末班车** (*mò bān chē*, last bus). | **Level 8.** The same reader knows 学校 and 星星 but needs help with **天文社** (*tiān wén shè*, astronomy club) and **观测** (*guān cè*, observe). |
 
-## Your first reading
+Both screenshots use the same sample vocabulary profile. The hints are turned up to 65% so you can compare them. They start at 8% in the app. If you know the vocabulary of astronomy better than bus travel, your pages could look quite different.
 
-1. **书架 · Library** — Search for **末班车** (*The Last Bus*) or browse 800 offline readings grouped by estimated HSK difficulty. Try a story about campus life, travel, science or culture.
-2. **逐句读 · Sentence by sentence** — Listen once. Read it back, then check the translation. Tap a word to see its sound and meaning. Rate how well you know it to personalize your pinyin hints.
-3. **字词本 · Word bank** — Save a whole phrase with the pencil. Keep the sentence it came from so you can hear how the phrase fits.
-4. **整篇读 · Full text** — Reread in paragraphs. Try **纯汉字** when you want to read without visible pinyin, or **朗读** to record and replay your voice.
-5. **复习 · Review** and **游戏 · Games** — Review due flashcards or play a short round with your saved words. Start by matching pinyin and characters. Work up to choosing tones, typing full readings and writing characters by hand.
+## Four steps from new to mastered
+
+A character, word or phrase you haven’t rated yet starts at **不认识** (new), with faint pinyin. Tap it in a reading to hear it, see its meaning and choose a rating. You can change that rating whenever you like. With **自动升级** on, the games can also move it up as you practice.
+
+| Rating | What you can do | One way to earn it in games | Pinyin while reading |
+| --- | --- | --- | --- |
+| **陌生** · Unfamiliar | Pick it out with a cue | Pick 末班车 once when shown *mò bān chē* | A faint hint stays above it |
+| **眼熟** · Recognizable | Read it with an occasional check | Type the full pinyin with tones correctly twice | Appears on request |
+| **熟悉** · Familiar | Recall it reliably | Type the full pinyin correctly four times in total | Appears on request |
+| **掌握** · Mastered | Write it from memory | Handwrite the whole answer correctly three times | No hint above the word |
+
+These counts carry over between rounds. Only independent answers count toward automatic promotion. A hint or a corrected attempt is practice. A mistake won’t lower your rating. You can rate **车** (*chē*, vehicle) on its own and still get help with **末班车**. Even two readings of the same character, like 还 (*hái* or *huán*), can have different ratings.
+
+| When 末班车 is 陌生 | After changing it to 眼熟 |
+| :--- | :--- |
+| <img src="images/rate-word.png" width="380" alt="The definition for 末班车 is open, with 陌生 selected and mò bān chē above the word in the story."> | <img src="images/read-again.png" width="380" alt="After choosing 眼熟, the hint above 末班车 is gone. The hint over 站牌 remains."> |
+
+The hint above **末班车** has disappeared. Farther down the page, **站牌** (*zhàn pái*, bus stop sign) still has one.
+
+## Try it with a passage
+
+1. Open **书架** and search for **末班车**. Choose **逐句读** to listen sentence by sentence. Try reading the second line before playing it. Check the English translation if you need it.
+2. Tap a word to rate it, or use the pencil to save an expression like **越下越大** (“raining harder and harder”) in **字词本**. A phrase keeps its own rating.
+3. In **游戏**, choose your saved words or let spaced review mix newer words with familiar ones that are due. **拼音灯会** asks you to match sounds and characters. **柿子雨** asks for the full pinyin. In **竹林听写**, write the characters yourself. You can also review with flashcards in **复习**.
+4. Open **整篇读** to read the same story in paragraphs, **纯汉字** to hide automatic hints or **朗读** to record and replay your voice.
+
+**Need a hint for just one sentence?** In **逐句读**, hold Shift on Mac or press and hold the sentence counter on Android. Release to return to your usual hints. Mastered words stay clear. Adjust hint strength under **设置 → 拼音** on Mac or **设置 → 常规 → 拼音浓度** on Android. Menu pinyin has its own switch.
+
+<details>
+<summary>See the Mac reader, phone bookshelf and a game</summary>
+
+<img src="images/mac-guided.png" width="760" alt="The Last Bus in the Mac reader with a rainy bus stop scene">
+
+<img src="images/library.png" width="215" alt="Browse the illustrated bookshelf"> <img src="images/reader.png" width="215" alt="Read one sentence at a time"> <img src="images/lanterns.png" width="215" alt="Pick the lantern showing 喜欢 for xǐ huan">
+
+</details>
 
 ## Install on Mac
 
@@ -64,4 +94,3 @@ If Samsung Auto Blocker or a device administrator prevents installation, see [Sa
 [Report a problem or suggest a reading](https://github.com/the-11th/CHIPanda-Learn/issues/new). Include your device, operating system, app version and what you tapped. For a language correction, include the title and sentence. Issues are public, so leave out personal details and recordings.
 
 Reading levels are estimates. Some texts and translations are AI-assisted. Credits and licenses for vocabulary, dictionary data, handwriting resources and audio are included in each app.
-
