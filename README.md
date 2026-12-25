@@ -4,9 +4,9 @@
 
 A Mandarin reader for bilingual speakers who understand more than they can read.
 
-[**Download for Mac**](https://github.com/the-11th/CHIPanda-Learn/releases/latest/download/CHIPanda-Learn-Mac.zip) · [**Download for Samsung & Android**](https://github.com/the-11th/CHIPanda-Learn/releases/latest/download/CHIPanda-Learn-Android.apk) · [Release notes](https://github.com/the-11th/CHIPanda-Learn/releases/latest)
+[**Download for Mac**](https://github.com/the-11th/CHIPanda-Learn/releases/latest/download/CHIPanda-Learn-Mac.zip) · [**Samsung & Android preview**](https://github.com/the-11th/CHIPanda-Learn/releases/latest/download/CHIPanda-Learn-Android.apk) · [Release notes](https://github.com/the-11th/CHIPanda-Learn/releases/latest)
 
-[Mac installation](#install-on-mac) · [Samsung installation](#install-on-samsung-or-android) · [How ratings work](#four-steps-from-new-to-mastered)
+[Mac installation](#install-on-mac) · [Samsung installation](#install-on-samsung-or-android) · [Reading samples](#four-reading-levels-on-mac) · [How ratings work](#four-steps-from-new-to-mastered)
 
 </div>
 
@@ -14,49 +14,77 @@ You hear *mò bān chē* and know it means the last bus. Finding **末班车** o
 
 CHIPanda Learn has 800 short readings in simplified Chinese, with Mandarin audio and English sentence translations. You can start with a story you understand by ear, mark the words you needed help reading and practice them in a game. When you open the story again, your ratings determine which words still have pinyin.
 
-## One reader, two stories
+## Four reading levels on Mac
 
-| Easier · 末班车 · The Last Bus | Harder · 城市边缘的黑夜 · Night at the Edge of the City |
-| :--- | :--- |
-| <img src="images/last-bus.png" width="420" alt="Level 2 story. Only 末班车 has pinyin in the opening four sentences."> | <img src="images/night-sky.png" width="420" alt="Level 8 story. Several words have pinyin, including 天文社, 观测 and 肉眼可见."> |
-| **Level 2.** In four sentences, this reader needs a hint for just one word, **末班车** (*mò bān chē*, last bus). | **Level 8.** The same reader knows 学校 and 星星 but needs help with **天文社** (*tiān wén shè*, astronomy club) and **观测** (*guān cè*, observe). |
+These passages come from the Mac app. The same sample reader knows everyday Mandarin and is still learning academic vocabulary. Pinyin follows the reader’s ratings across all four books. The screenshots use 65% hint opacity for legibility. The default is 8%.
 
-Both screenshots use the same sample vocabulary profile. The hints are turned up to 65% so you can compare them. They start at 8% in the app. If you know the vocabulary of astronomy better than bus travel, your pages could look quite different.
+### Level 1 · 八点的课 · The eight o’clock class
+
+**你在哪儿？** Where are you? This conversation uses short questions and familiar answers. The reader recognizes every word on the page, so there’s no pinyin.
+
+<p align="center"><img src="images/reader.png" width="800" alt="Mac reader showing six short lines of dialogue in Chinese with no pinyin."></p>
+
+### Level 2 · 末班车 · The last bus
+
+**雨越下越大，末班车还没来。** The rain gets heavier and the last bus still hasn’t come. The reader knows the pattern 越…越… but needs hints for 末班车 (*mò bān chē*, last bus) and 站牌 (*zhàn pái*, bus stop sign).
+
+<p align="center"><img src="images/last-bus.png" width="800" alt="Mac reader at a rainy bus stop. Only 末班车 and 站牌 have pinyin in the passage."></p>
+
+### Level 4 · 我把家写错了 · Getting the word “home” wrong
+
+An exchange application asks for the student’s **母语** (*mǔ yǔ*, mother tongue). They write “Chinese” without hesitation, then struggle to explain their research in the interview. Try reading **理所当然** (*lǐ suǒ dāng rán*) as a single expression.
+
+<p align="center"><img src="images/mac-guided.png" width="800" alt="Mac reader showing a student’s account of an interview. Pinyin appears over 项目, 母语, 理所当然 and 面试官."></p>
+
+### Level 8 · 城市边缘的黑夜 · Darkness at the edge of the city
+
+An astronomy club counts stars at five sites. Why did the farthest one have the fewest visible stars? Longer sentences bring in **观测** (*guān cè*, observe) and **肉眼可见** (*ròu yǎn kě jiàn*, visible to the naked eye). Familiar words like 学校 and 星星 still have no hints.
+
+<p align="center"><img src="images/night-sky.png" width="800" alt="Mac dark mode with longer sentences and pinyin above unfamiliar astronomy and fieldwork terms."></p>
 
 ## Four steps from new to mastered
 
-A character, word or phrase you haven’t rated yet starts at **不认识** (new), with faint pinyin. Tap it in a reading to hear it, see its meaning and choose a rating. You can change that rating whenever you like. With **自动升级** on, the games can also move it up as you practice.
+A character, word or phrase you haven’t rated yet starts at **不认识** (new), with faint pinyin. Click it in a reading to hear it, see its meaning and choose a rating. You can change that rating whenever you like. With **自动升级** on, the games can also move it up as you practice.
 
-| Rating | What you can do | One way to earn it in games | Pinyin while reading |
-| --- | --- | --- | --- |
-| **陌生** · Unfamiliar | Pick it out with a cue | Pick 末班车 once when shown *mò bān chē* | A faint hint stays above it |
-| **眼熟** · Recognizable | Read it with an occasional check | Type the full pinyin with tones correctly twice | Appears on request |
-| **熟悉** · Familiar | Recall it reliably | Type the full pinyin correctly four times in total | Appears on request |
-| **掌握** · Mastered | Write it from memory | Handwrite the whole answer correctly three times | No hint above the word |
+1. **陌生 · Unfamiliar.** Pick 末班车 once when shown *mò bān chē*. A faint hint stays above the word.
+2. **眼熟 · Recognizable.** Type its full pinyin with tones correctly twice. The hint now appears when you ask for it.
+3. **熟悉 · Familiar.** Recall the full pinyin correctly four times in total. Hints stay on request, and you can filter these words separately for review.
+4. **掌握 · Mastered.** Handwrite the complete answer correctly three times. Pinyin stays off above the word, even when you reveal a whole sentence.
 
 These counts carry over between rounds. Only independent answers count toward automatic promotion. A hint or a corrected attempt is practice. A mistake won’t lower your rating. You can rate **车** (*chē*, vehicle) on its own and still get help with **末班车**. Even two readings of the same character, like 还 (*hái* or *huán*), can have different ratings.
 
-| When 末班车 is 陌生 | After changing it to 眼熟 |
-| :--- | :--- |
-| <img src="images/rate-word.png" width="380" alt="The definition for 末班车 is open, with 陌生 selected and mò bān chē above the word in the story."> | <img src="images/read-again.png" width="380" alt="After choosing 眼熟, the hint above 末班车 is gone. The hint over 站牌 remains."> |
+**Try changing a rating.** Click 末班车 in the second line and choose 眼熟. The panel closes immediately.
 
-The hint above **末班车** has disappeared. Farther down the page, **站牌** (*zhàn pái*, bus stop sign) still has one.
+<p align="center"><img src="images/rate-word.png" width="800" alt="Mac word panel for 末班车. The current rating is 陌生. The next rating, 眼熟, is in the middle."></p>
+
+<details>
+<summary>See the same page after choosing 眼熟</summary>
+
+The hint above **末班车** has disappeared from the title and the sentence. **站牌** still has its own hint.
+
+<p align="center"><img src="images/read-again.png" width="800" alt="Mac reader showing 末班车 without pinyin and 站牌 with pinyin after the rating change."></p>
+
+</details>
 
 ## Try it with a passage
 
 1. Open **书架** and search for **末班车**. Choose **逐句读** to listen sentence by sentence. Try reading the second line before playing it. Check the English translation if you need it.
-2. Tap a word to rate it, or use the pencil to save an expression like **越下越大** (“raining harder and harder”) in **字词本**. A phrase keeps its own rating.
+2. Click a word to rate it, or use the pencil to save an expression like **越下越大** (“raining harder and harder”) in **字词本**. A phrase keeps its own rating.
 3. In **游戏**, choose your saved words or let spaced review mix newer words with familiar ones that are due. **拼音灯会** asks you to match sounds and characters. **柿子雨** asks for the full pinyin. In **竹林听写**, write the characters yourself. You can also review with flashcards in **复习**.
 4. Open **整篇读** to read the same story in paragraphs, **纯汉字** to hide automatic hints or **朗读** to record and replay your voice.
 
 **Need a hint for just one sentence?** In **逐句读**, hold Shift on Mac or press and hold the sentence counter on Android. Release to return to your usual hints. Mastered words stay clear. Adjust hint strength under **设置 → 拼音** on Mac or **设置 → 常规 → 拼音浓度** on Android. Menu pinyin has its own switch.
 
 <details>
-<summary>See the Mac reader, phone bookshelf and a game</summary>
+<summary>Browse the Mac bookshelf and play 拼音灯会</summary>
 
-<img src="images/mac-guided.png" width="760" alt="The Last Bus in the Mac reader with a rainy bus stop scene">
+Search by title or filter the illustrated shelf by reading level.
 
-<img src="images/library.png" width="215" alt="Browse the illustrated bookshelf"> <img src="images/reader.png" width="215" alt="Read one sentence at a time"> <img src="images/lanterns.png" width="215" alt="Pick the lantern showing 喜欢 for xǐ huan">
+<p align="center"><img src="images/library.png" width="800" alt="Mac bookshelf with eight beginner readings, pins and progress indicators."></p>
+
+Which lantern matches **ěr jī**? The sentence gives you a clue. Pick the word you would use for headphones.
+
+<p align="center"><img src="images/lanterns.png" width="800" alt="Mac lantern game with the options 耳机, 邮件 and 电梯."></p>
 
 </details>
 
@@ -72,6 +100,8 @@ Requires an **Apple silicon Mac** (M1 or later) running **macOS 14 Sonoma or lat
 If your Mac reports damage or malware, or the checksum differs, stop and delete the download. School and work Macs may restrict installation.
 
 ## Install on Samsung or Android
+
+**Android is still in development.** The APK is a preview. All screenshots above show the Mac app.
 
 Requires **Android 8.0 or later** with an up-to-date Android System WebView. The APK is a direct Android installer. It won't run on iPhone or iPad.
 
