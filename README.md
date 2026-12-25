@@ -2,7 +2,7 @@
 
 # CHIPanda Learn · 熊猫中文
 
-A Mandarin reader for bilingual speakers who understand more than they can read.
+A Chinese learning app designed for bilingual speakers.
 
 [**Download for Mac**](https://github.com/the-11th/CHIPanda-Learn/releases/latest/download/CHIPanda-Learn-Mac.zip) · [**Samsung & Android preview**](https://github.com/the-11th/CHIPanda-Learn/releases/latest/download/CHIPanda-Learn-Android.apk) · [Release notes](https://github.com/the-11th/CHIPanda-Learn/releases/latest)
 
@@ -10,13 +10,11 @@ A Mandarin reader for bilingual speakers who understand more than they can read.
 
 </div>
 
-You hear *mò bān chē* and know it means the last bus. Finding **末班车** on a timetable can take a few seconds longer.
-
-CHIPanda Learn has 800 short readings in simplified Chinese, with Mandarin audio and English sentence translations. You can start with a story you understand by ear, mark the words you needed help reading and practice them in a game. When you open the story again, your ratings determine which words still have pinyin.
+CHIPanda Learn has 800 short readings in simplified Chinese, with Mandarin audio as well as English sentence translations. After completing the pretest in the settings, the app now knows how to present any story to you, with the proper amount of help calibrated for its difficulty. 
 
 ## Four reading levels on Mac
 
-These passages come from the Mac app. The same sample reader knows everyday Mandarin and is still learning academic vocabulary. Pinyin follows the reader’s ratings across all four books. The screenshots use 65% hint opacity for legibility. The default is 8%.
+These passages come from the Mac app. The same sample reader knows everyday Mandarin and is still learning academic vocabulary. Pinyin follows the reader’s ratings across all four books. The screenshots use 65% hint opacity for legibility, the default is 8% so it's not easy to see while reading. 
 
 ### Level 1 · 八点的课 · The eight o’clock class
 
