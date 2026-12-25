@@ -22,25 +22,25 @@ These passages come from the Mac app. The same sample reader knows everyday Mand
 
 **你在哪儿？** Where are you? This conversation uses short questions and familiar answers. The reader recognizes every word on the page, so there’s no pinyin.
 
-<p align="center"><img src="images/reader.png" width="800" alt="Mac reader showing six short lines of dialogue in Chinese with no pinyin."></p>
+<p align="center"><img src="images/mac-level-1-class.png" width="800" alt="Mac reader showing six short lines of dialogue in Chinese with no pinyin."></p>
 
 ### Level 2 · 末班车 · The last bus
 
 **雨越下越大，末班车还没来。** The rain gets heavier and the last bus still hasn’t come. The reader knows the pattern 越…越… but needs hints for 末班车 (*mò bān chē*, last bus) and 站牌 (*zhàn pái*, bus stop sign).
 
-<p align="center"><img src="images/last-bus.png" width="800" alt="Mac reader at a rainy bus stop. Only 末班车 and 站牌 have pinyin in the passage."></p>
+<p align="center"><img src="images/mac-level-2-bus.png" width="800" alt="Mac reader at a rainy bus stop. Only 末班车 and 站牌 have pinyin in the passage."></p>
 
 ### Level 4 · 我把家写错了 · Getting the word “home” wrong
 
 An exchange application asks for the student’s **母语** (*mǔ yǔ*, mother tongue). They write “Chinese” without hesitation, then struggle to explain their research in the interview. Try reading **理所当然** (*lǐ suǒ dāng rán*) as a single expression.
 
-<p align="center"><img src="images/mac-guided.png" width="800" alt="Mac reader showing a student’s account of an interview. Pinyin appears over 项目, 母语, 理所当然 and 面试官."></p>
+<p align="center"><img src="images/mac-level-4-interview.png" width="800" alt="Mac reader showing a student’s account of an interview. Pinyin appears over 项目, 母语, 理所当然 and 面试官."></p>
 
 ### Level 8 · 城市边缘的黑夜 · Darkness at the edge of the city
 
 An astronomy club counts stars at five sites. Why did the farthest one have the fewest visible stars? Longer sentences bring in **观测** (*guān cè*, observe) and **肉眼可见** (*ròu yǎn kě jiàn*, visible to the naked eye). Familiar words like 学校 and 星星 still have no hints.
 
-<p align="center"><img src="images/night-sky.png" width="800" alt="Mac dark mode with longer sentences and pinyin above unfamiliar astronomy and fieldwork terms."></p>
+<p align="center"><img src="images/mac-level-8-astronomy.png" width="800" alt="Mac dark mode with longer sentences and pinyin above unfamiliar astronomy and fieldwork terms."></p>
 
 ## Four steps from new to mastered
 
@@ -55,14 +55,14 @@ These counts carry over between rounds. Only independent answers count toward au
 
 **Try changing a rating.** Click 末班车 in the second line and choose 眼熟. The panel closes immediately.
 
-<p align="center"><img src="images/rate-word.png" width="800" alt="Mac word panel for 末班车. The current rating is 陌生. The next rating, 眼熟, is in the middle."></p>
+<p align="center"><img src="images/mac-rating.png" width="800" alt="Mac word panel for 末班车. The current rating is 陌生. The next rating, 眼熟, is in the middle."></p>
 
 <details>
 <summary>See the same page after choosing 眼熟</summary>
 
 The hint above **末班车** has disappeared from the title and the sentence. **站牌** still has its own hint.
 
-<p align="center"><img src="images/read-again.png" width="800" alt="Mac reader showing 末班车 without pinyin and 站牌 with pinyin after the rating change."></p>
+<p align="center"><img src="images/mac-hint-removed.png" width="800" alt="Mac reader showing 末班车 without pinyin and 站牌 with pinyin after the rating change."></p>
 
 </details>
 
@@ -80,11 +80,11 @@ The hint above **末班车** has disappeared from the title and the sentence. **
 
 Search by title or filter the illustrated shelf by reading level.
 
-<p align="center"><img src="images/library.png" width="800" alt="Mac bookshelf with eight beginner readings, pins and progress indicators."></p>
+<p align="center"><img src="images/mac-library.png" width="800" alt="Mac bookshelf with eight beginner readings, pins and progress indicators."></p>
 
 Which lantern matches **ěr jī**? The sentence gives you a clue. Pick the word you would use for headphones.
 
-<p align="center"><img src="images/lanterns.png" width="800" alt="Mac lantern game with the options 耳机, 邮件 and 电梯."></p>
+<p align="center"><img src="images/mac-lanterns.png" width="800" alt="Mac lantern game with the options 耳机, 邮件 and 电梯."></p>
 
 </details>
 
